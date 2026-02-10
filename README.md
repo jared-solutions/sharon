@@ -1,6 +1,6 @@
 # Will You Be My Valentine? 💕
 
-A special Valentine's Day proposal website for Nyambura.
+A special Valentine's Day proposal for Sharon.
 
 ## About This Project
 
@@ -9,7 +9,7 @@ This is a romantic Valentine's Day proposal website built with React, TypeScript
 - 🎀 Beautiful countdown to Valentine's Day
 - 💝 Romantic animations and floating hearts
 - 📝 Interactive "Yes" or "No" response options
-- 🎉 Celebration screen for when she says "Yes"
+- 🎉 Celebration screen when she says "Yes"
 - 💔 Sweet rejection screen with love notes
 - 📍 Date planning suggestion feature
 
@@ -53,4 +53,4 @@ To customize this for your own Valentine's proposal:
 
 ## License
 
-Made with ❤️ for Nyambura
+Made with ❤️ for Sharon

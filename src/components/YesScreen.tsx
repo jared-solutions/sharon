@@ -8,10 +8,8 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import nyambura1 from "@/assets/nyambura1.jpeg";
-import nyambura2 from "@/assets/nyambura 2.jpeg";
-import nyambura3 from "@/assets/nyambura 3.jpeg";
-// import nyamburaVideo from "@/assets/nyambura video.mp4"; // Uncomment if you have a video for Nyambura
+import sharon1 from "@/assets/sharon1.jpeg";
+import sharon2 from "@/assets/sharon 2.jpeg";
 
 interface YesScreenProps {
   onBack: () => void;
@@ -20,7 +18,7 @@ interface YesScreenProps {
 // Replace with your FormSpree form ID after creating at https://formspree.io
 const FORMSPREE_URL = "https://formspree.io/f/xjgknzgp";
 
-const nyamburaImages = [nyambura1, nyambura2, nyambura3];
+const sharonImages = [sharon1, sharon2];
 
 const YesScreen = ({ onBack }: YesScreenProps) => {
   const [place, setPlace] = useState("");
@@ -45,7 +43,7 @@ const YesScreen = ({ onBack }: YesScreenProps) => {
   // Cycle through images every 3 seconds
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrentImageIndex((prev) => (prev + 1) % nyamburaImages.length);
+      setCurrentImageIndex((prev) => (prev + 1) % sharonImages.length);
     }, 3000);
     return () => clearInterval(interval);
   }, []);
@@ -142,14 +140,14 @@ const YesScreen = ({ onBack }: YesScreenProps) => {
       </div>
 
       <div className="card-romantic max-w-2xl w-full text-center">
-        {/* Nyambura's images slideshow */}
+        {/* Sharon's images slideshow */}
         <div className="relative rounded-xl overflow-hidden mb-8 animate-fade-up">
           <div className="relative w-full h-64 md:h-80 overflow-hidden">
-            {nyamburaImages.map((image, index) => (
+            {sharonImages.map((image, index) => (
               <img
                 key={index}
                 src={image}
-                alt={`Nyambura ${index + 1}`}
+                alt={`Sharon ${index + 1}`}
                 className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
                   index === currentImageIndex ? "opacity-100" : "opacity-0"
                 }`}
@@ -180,7 +178,7 @@ const YesScreen = ({ onBack }: YesScreenProps) => {
             You've Made Me the Happiest! 🥰
           </h2>
           <p className="font-body text-base md:text-lg text-foreground/80 leading-relaxed mb-4">
-            Thank you for saying yes, Nyambura! You have no idea how much this means to me. 
+            Thank you for saying yes, Sharon! You have no idea how much this means to me. 
             Get ready for a day full of love, laughter, and unforgettable memories just for us. ❤️
           </p>
           <p className="font-body text-base md:text-lg text-foreground/80 leading-relaxed mb-4">
@@ -196,7 +194,7 @@ const YesScreen = ({ onBack }: YesScreenProps) => {
             <h3 className="font-display text-lg font-semibold text-foreground">A Little Love Note</h3>
           </div>
           <p className="font-body text-sm md:text-base text-foreground/70 leading-relaxed italic mb-3">
-            Nyambura, you are the reason I wake up smiling. You are the reason I believe in forever. 
+            Sharon, you are the reason I wake up smiling. You are the reason I believe in forever. 
             Your kindness, your strength, your beautiful heart — they inspire me every single day.
           </p>
           <p className="font-body text-sm md:text-base text-foreground/70 leading-relaxed italic mb-3">
@@ -343,7 +341,7 @@ const YesScreen = ({ onBack }: YesScreenProps) => {
             I love you not only for what you are, but for what I am when I am with you.
           </p>
           <p className="font-body text-sm text-primary mt-4 font-medium">
-            Happy Valentine's Day, Nyambura! 💖
+            Happy Valentine's Day, Sharon! 💖
           </p>
         </div>
       </div>
